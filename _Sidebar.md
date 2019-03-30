@@ -6,3 +6,4 @@
 ## Manufacturers
 
 - [Oppo](./Oppo)
+- [Xiaomi](./Xiaomi)
