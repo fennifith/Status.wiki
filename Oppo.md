@@ -1,5 +1,3 @@
-# Oppo
-
 ## Oppo F1S
 
 The default behavior of the phone seems to be to kill Status and disable the accessibility service whenever the screen is turned off for a long period of time. This can be prevented, though, by:
